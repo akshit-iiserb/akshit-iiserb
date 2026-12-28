@@ -23,7 +23,7 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><h3>Role fit</h3><p>Machine learning &amp; full-stack developer · Python · Jupyter Notebook · TypeScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>258 contributions · 51 active days</p></td>
 </tr>
 </table>
@@ -34,7 +34,7 @@
 
 <table width="100%">
 <tr>
-<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>12</strong><br /><sub>Repositories</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
 <td width="25%" align="center"><strong>258</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
@@ -54,8 +54,8 @@
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=akshit-iiserb&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F242487222%3Fv%3D4&amp;repos=akshit-iiserb%2FHTH-IBAC%2Cakshit-iiserb%2FTuberculosis-Predictor-Model%2Cakshit-iiserb%2Fpulsepoll%2Cakshit-iiserb%2FMediapipe&amp;v=recruiter-projects-1&amp;mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=akshit-iiserb&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F242487222%3Fv%3D4&amp;repos=akshit-iiserb%2FHTH-IBAC%2Cakshit-iiserb%2FTuberculosis-Predictor-Model%2Cakshit-iiserb%2Fpulsepoll%2Cakshit-iiserb%2FMediapipe&amp;v=recruiter-projects-1&amp;mode=dark" width="100%" alt="Akshit Pandey selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=akshit-iiserb&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F242487222%3Fv%3D4&amp;repos=akshit-iiserb%2FHTH-IBAC%2Cakshit-iiserb%2FTuberculosis-Predictor-Model%2Cakshit-iiserb%2Fpulsepoll%2Cakshit-iiserb%2FTennis-Analysis&amp;v=recruiter-projects-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=akshit-iiserb&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F242487222%3Fv%3D4&amp;repos=akshit-iiserb%2FHTH-IBAC%2Cakshit-iiserb%2FTuberculosis-Predictor-Model%2Cakshit-iiserb%2Fpulsepoll%2Cakshit-iiserb%2FTennis-Analysis&amp;v=recruiter-projects-1&amp;mode=dark" width="100%" alt="Akshit Pandey selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
@@ -71,7 +71,7 @@
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/akshit-iiserb/Tuberculosis-Predictor-Model">Tuberculosis-Predictor-Model</a></h3><p>Tuberculosis detection with YOLO — analysing chest X-ray images with a trained object-detection model.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/akshit-iiserb/pulsepoll">pulsepoll</a></h3><p>PulseRoom — live audience engagement with polls, Q&amp;A, quizzes and word clouds.</p><p><sub>TypeScript · ⭐ 0 · 🍴 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/akshit-iiserb/Mediapipe">Mediapipe</a></h3><p>MediaPipe learning notes and face-detection experiments.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/akshit-iiserb/Tennis-Analysis">Tennis-Analysis</a></h3><p>Tennis match analysis with YOLO — player and ball detection, court keypoints, and model fine-tuning.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
 </tr>
 </table>
 
